@@ -77,6 +77,32 @@ The 0.70 target was not met and this is reported as-is; see
   when `%TEMP%\pytest-of-<user>` is not writable, reporting an error rather than a
   result. It now uses `tempfile`.
 
+### Fixed after packaging review
+
+Two defects were only visible by running the packaged application on a real
+desktop — the existing automated suites were all green while both were present.
+
+- **A stray console window appeared whenever the EEG service started.** The
+  release build is a GUI-subsystem binary with no console, so spawning the
+  console-subsystem `python.exe` made Windows allocate a new console for it. The
+  user saw a black window that stayed open for the whole session and could not be
+  dismissed without killing the EEG service. The spawn now sets
+  `CREATE_NO_WINDOW` (`0x08000000`). stdin/stdout/stderr pipes are unchanged, so
+  diagnostics are unaffected — verified by
+  `scripts/verify-stderr-capture.py`.
+
+- **Literal `\`r\`n` escape sequences rendered as visible text** at the bottom of
+  the BrainTwin right rail. A PowerShell-generated edit had written the escape
+  sequence into JSX as literal characters instead of real newlines, so React
+  rendered it as a text node between `<ReplayPanel />` and
+  `<ClassificationPanel />`. Restored to real newlines.
+
+- **Packaging note (process, not product):** `frontendDist: "../dist"` means Tauri
+  compiles the UI *into the executable*. Replacing the `dist/` folder inside a
+  built package has no effect — only `tauri build` produces a new UI. This was
+  discovered while validating the fix above and is now documented here so the
+  packaging step is not misread later.
+
 ### Known limitations
 
 See [KNOWN-LIMITATIONS.md](KNOWN-LIMITATIONS.md). Highlights:

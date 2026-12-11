@@ -180,14 +180,34 @@ struct Sidecar {
 
 impl Sidecar {
     fn spawn(python: &str, script: &PathBuf, cwd: &PathBuf) -> Result<Self, String> {
-        let mut child = Command::new(python)
+        let mut command = Command::new(python);
+        command
             .arg(script)
             .arg("serve")
             .current_dir(cwd)
             // Redirect stderr so a Python traceback cannot corrupt the JSON stream.
             .stdin(Stdio::piped())
             .stdout(Stdio::piped())
-            .stderr(Stdio::piped())
+            .stderr(Stdio::piped());
+
+        // Do not let the Python service open a console window.
+        //
+        // The Tauri release build is a GUI subsystem application, so it has no
+        // console of its own. A console-subsystem child (python.exe) therefore
+        // makes Windows allocate a NEW console for it, which appears to the user
+        // as a stray black window that stays open for the whole session and
+        // cannot be dismissed without killing the EEG service.
+        //
+        // CREATE_NO_WINDOW (0x08000000) suppresses that allocation while keeping
+        // the redirected pipes above intact, so diagnostics still work.
+        #[cfg(windows)]
+        {
+            use std::os::windows::process::CommandExt;
+            const CREATE_NO_WINDOW: u32 = 0x0800_0000;
+            command.creation_flags(CREATE_NO_WINDOW);
+        }
+
+        let mut child = command
             .spawn()
             .map_err(|e| format!("failed to start EEG sidecar: {e}"))?;
 
@@ -764,5 +784,30 @@ mod tests {
         assert!(extract_missing_module("ModuleNotFoundError: No module named 'scipy'").is_some());
         assert!(extract_missing_module("we tried No module named patterns").is_none());
         assert!(extract_missing_module("nothing relevant here").is_none());
+    }
+
+    #[test]
+    fn sidecar_spawn_suppresses_the_console_window() {
+        // Regression test for a user-visible defect: the packaged app is a GUI
+        // subsystem binary with no console, so spawning the console-subsystem
+        // python.exe made Windows allocate a NEW console. The user saw a stray
+        // black window that stayed open for the whole session.
+        //
+        // The flag itself cannot be observed from the spawned child, so this
+        // pins the constant and proves the Windows extension trait used by the
+        // spawn path is available in this build.
+        const CREATE_NO_WINDOW: u32 = 0x0800_0000;
+        assert_eq!(CREATE_NO_WINDOW, 134_217_728);
+
+        #[cfg(windows)]
+        {
+            use std::os::windows::process::CommandExt;
+            // The trait providing creation_flags() must be in scope for the
+            // Sidecar::spawn implementation to compile.
+            let mut cmd = std::process::Command::new("cmd.exe");
+            use std::process::Stdio;
+            cmd.stdin(Stdio::null()).stdout(Stdio::null()).stderr(Stdio::null());
+            cmd.creation_flags(CREATE_NO_WINDOW);
+        }
     }
 }

@@ -235,7 +235,13 @@ export function BrainTwinPage({ stageMounted = true }: { stageMounted?: boolean 
           )}
         </Panel>
 
-        <ReplayPanel />`r`n`r`n        <ClassificationPanel />`r`n`r`n        <BandValuesPanel selectedBand={ui.selectedBand} />`r`n`r`n        <Panel title="Activity overlay" hint="illustrative" className="shrink-0">
+        <ReplayPanel />
+
+        <ClassificationPanel />
+
+        <BandValuesPanel selectedBand={ui.selectedBand} />
+
+        <Panel title="Activity overlay" hint="illustrative" className="shrink-0">
           <div className="space-y-1">
             {BANDS.map((b) => {
               const active = ui.selectedBand === b.id
