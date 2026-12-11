@@ -1,0 +1,16 @@
+# Core dependencies for the NeuroBridge Studio EEG processing service.
+#
+# Install with:
+#     python -m pip install -r requirements.txt
+#
+# All of these are BSD-3-Clause (see docs/R4-LICENCE-REVIEW.md). Pinned to the
+# versions the project was verified against; newer releases are expected to work,
+# but these are what the published experiment results came from.
+
+numpy>=1.26,<3
+scipy>=1.11,<2
+scikit-learn>=1.3,<2
+pyedflib>=0.1.36,<0.2
+
+# Optional: only needed to run the automated test suite.
+# pytest>=8,<10

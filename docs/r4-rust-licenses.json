@@ -1,0 +1,53 @@
+{
+  "generatedAt": "2026-12-11T13:21:19.8083297+08:00",
+  "linkedCrates": 207,
+  "totalCrates": 222,
+  "linkedCopyleft": [
+    {
+      "crate": "option-ext",
+      "version": "0.2.0",
+      "license": "MPL-2.0",
+      "linked": true,
+      "copyleft": true
+    },
+    {
+      "crate": "cssparser-macros",
+      "version": "0.7.1",
+      "license": "MPL-2.0",
+      "linked": true,
+      "copyleft": true
+    },
+    {
+      "crate": "cssparser",
+      "version": "0.38.0",
+      "license": "MPL-2.0",
+      "linked": true,
+      "copyleft": true
+    },
+    {
+      "crate": "dtoa-short",
+      "version": "0.3.5",
+      "license": "MPL-2.0",
+      "linked": true,
+      "copyleft": true
+    },
+    {
+      "crate": "selectors",
+      "version": "0.41.0",
+      "license": "MPL-2.0",
+      "linked": true,
+      "copyleft": true
+    }
+  ],
+  "buildOnlyCopyleft": [],
+  "unknownLicense": [
+    {
+      "crate": "neurobridge-studio",
+      "version": "0.1.0",
+      "license": "UNKNOWN",
+      "linked": true,
+      "copyleft": false
+    }
+  ],
+  "verdict": "NON-PERMISSIVE CRATE LINKED"
+}

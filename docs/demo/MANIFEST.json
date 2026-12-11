@@ -1,0 +1,61 @@
+{
+  "generatedAt": "2026-12-11T05:26:29.106Z",
+  "note": "All images are live screenshots of the packaged desktop app; none are simulated or edited.",
+  "images": [
+    {
+      "file": "01-dashboard.png",
+      "title": "Dashboard",
+      "description": "Synthetic EEG monitor. The footer states \"Synthetic data — not clinically valid\"."
+    },
+    {
+      "file": "02-braintwin-real-eeg.png",
+      "title": "BrainTwin Studio with recorded EEG",
+      "description": "S004R03 replaying; footer reads \"Recorded EEG replay · S004R03 · not clinically valid\"."
+    },
+    {
+      "file": "03-panel-eeg-source.png",
+      "title": "EEG data source panel",
+      "description": "Subject/run selection, transport, latency, ODC-By licence notice."
+    },
+    {
+      "file": "04-panel-classification.png",
+      "title": "BCI classification panel",
+      "description": "Accepted prediction with decision margin, model version, subject/session."
+    },
+    {
+      "file": "05-panel-band-power.png",
+      "title": "Measured band power",
+      "description": "Five bands from the recording, absolute µV² and relative share."
+    },
+    {
+      "file": "06-band-beta.png",
+      "title": "BrainTwin, Beta band",
+      "description": "Same recording, different band — the overlay re-tints from measured band power."
+    },
+    {
+      "file": "07-band-alpha.png",
+      "title": "BrainTwin, Alpha band",
+      "description": "Same recording, different band — the overlay re-tints from measured band power."
+    },
+    {
+      "file": "08-rejection-state.png",
+      "title": "Rejection state",
+      "description": "Threshold raised: the decoder reports Uncertain — rejected and states that no intent is inferred."
+    },
+    {
+      "file": "09-subject-s003-chance.png",
+      "title": "Subject S003 — at chance",
+      "description": "Balanced accuracy 0.500. Included deliberately to show a genuinely undecodable subject."
+    },
+    {
+      "file": "10-signal-lab.png",
+      "title": "Signal Lab",
+      "description": "Eight-channel waveform, 250 Hz synthetic."
+    },
+    {
+      "file": "11-frequency-analysis.png",
+      "title": "Frequency Analysis",
+      "description": "Welch PSD with band shading."
+    }
+  ]
+}

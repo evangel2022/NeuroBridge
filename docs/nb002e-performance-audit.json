@@ -1,0 +1,74 @@
+{
+  "generatedAt": "2026-12-10T15:33:53.811Z",
+  "sidecarBenchmark": {
+    "achievableFps": 124.9,
+    "frames": 400,
+    "maxMs": 25.527,
+    "meanMs": 8.006,
+    "openMs": 155.22,
+    "p50Ms": 10.953,
+    "p95Ms": 15.632,
+    "p99Ms": 20.507,
+    "recordingId": "S004R03"
+  },
+  "inAppRoundTripMs": {
+    "n": 100,
+    "mean": 6.302,
+    "p50": 7.6,
+    "p95": 10.8,
+    "p99": 14.7,
+    "max": 15.2
+  },
+  "batchFetch": {
+    "frames": 60,
+    "totalMs": 151.2,
+    "perFrameMs": 2.52
+  },
+  "renderIdle": {
+    "n": 181,
+    "mean": 16.635,
+    "p50": 16.7,
+    "p95": 18.2,
+    "p99": 18.8,
+    "max": 19.2,
+    "fps": 60.1
+  },
+  "renderPlaying": {
+    "n": 301,
+    "mean": 16.668,
+    "p50": 16.7,
+    "p95": 22.9,
+    "p99": 25.1,
+    "max": 26.5,
+    "fps": 60
+  },
+  "updateRateHz": 10,
+  "processes": {
+    "msedgewebview2": {
+      "processes": 12,
+      "mb": 1063.3,
+      "cpuSeconds": 1314.2
+    },
+    "neurobridge-studio": {
+      "processes": 1,
+      "mb": 29.2,
+      "cpuSeconds": 23.9
+    },
+    "python": {
+      "processes": 2,
+      "mb": 1160,
+      "cpuSeconds": 318.8
+    }
+  },
+  "sidecarMemoryMb": 132.5,
+  "blockingAssessment": {
+    "idleMaxFrameGapMs": 19.2,
+    "playingMaxFrameGapMs": 26.5,
+    "verdict": "no significant UI-thread blocking detected"
+  },
+  "eegUpdateBudget": {
+    "targetHz": "15-30",
+    "measuredHz": 10,
+    "withinTarget": false
+  }
+}

@@ -1,0 +1,2730 @@
+{
+  "generatedAt": "2026-12-10T10:29:58Z",
+  "milestone": "NB-UI-002",
+  "dataset": {
+    "name": "PhysioNet EEG Motor Movement/Imagery Dataset",
+    "version": "1.0.0",
+    "doi": "10.13026/C28G6P",
+    "citation": "Schalk, G. (2009). EEG Motor Movement/Imagery Dataset (version 1.0.0). PhysioNet. RRID:SCR_007345.",
+    "license": "Open Data Commons Attribution License v1.0 (ODC-By 1.0)",
+    "license_url": "https://opendatacommons.org/licenses/by/1-0/",
+    "sample_rate": 160,
+    "channels": 64,
+    "runsUsed": [
+      "R03",
+      "R07",
+      "R11"
+    ],
+    "task": "left-fist vs right-fist motor imagery (T1 vs T2 in R03/R07/R11)",
+    "filesOnDisk": 79,
+    "subjectsOnDisk": 17,
+    "bytesOnDisk": 202389024,
+    "perFile": [
+      {
+        "file": "S001/S001R03.edf",
+        "subject": "S001",
+        "run": "R03",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 125.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "left_fist": 7,
+          "right_fist": 8
+        }
+      },
+      {
+        "file": "S001/S001R07.edf",
+        "subject": "S001",
+        "run": "R07",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 125.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "right_fist": 8,
+          "left_fist": 7
+        }
+      },
+      {
+        "file": "S002/S002R03.edf",
+        "subject": "S002",
+        "run": "R03",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "right_fist": 8,
+          "left_fist": 7
+        }
+      },
+      {
+        "file": "S002/S002R07.edf",
+        "subject": "S002",
+        "run": "R07",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "left_fist": 8,
+          "right_fist": 7
+        }
+      },
+      {
+        "file": "S003/S003R03.edf",
+        "subject": "S003",
+        "run": "R03",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 125.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "left_fist": 8,
+          "right_fist": 7
+        }
+      },
+      {
+        "file": "S003/S003R07.edf",
+        "subject": "S003",
+        "run": "R07",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 125.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "right_fist": 8,
+          "left_fist": 7
+        }
+      },
+      {
+        "file": "S004/S004R03.edf",
+        "subject": "S004",
+        "run": "R03",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "left_fist": 8,
+          "right_fist": 7
+        }
+      },
+      {
+        "file": "S004/S004R07.edf",
+        "subject": "S004",
+        "run": "R07",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "left_fist": 8,
+          "right_fist": 7
+        }
+      },
+      {
+        "file": "S005/S005R03.edf",
+        "subject": "S005",
+        "run": "R03",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "right_fist": 7,
+          "left_fist": 8
+        }
+      },
+      {
+        "file": "S005/S005R07.edf",
+        "subject": "S005",
+        "run": "R07",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "left_fist": 7,
+          "right_fist": 8
+        }
+      },
+      {
+        "file": "S006/S006R03.edf",
+        "subject": "S006",
+        "run": "R03",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "left_fist": 7,
+          "right_fist": 8
+        }
+      },
+      {
+        "file": "S006/S006R07.edf",
+        "subject": "S006",
+        "run": "R07",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "right_fist": 7,
+          "left_fist": 8
+        }
+      },
+      {
+        "file": "S007/S007R03.edf",
+        "subject": "S007",
+        "run": "R03",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 125.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "left_fist": 8,
+          "right_fist": 7
+        }
+      },
+      {
+        "file": "S007/S007R07.edf",
+        "subject": "S007",
+        "run": "R07",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 125.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "left_fist": 7,
+          "right_fist": 8
+        }
+      },
+      {
+        "file": "S008/S008R03.edf",
+        "subject": "S008",
+        "run": "R03",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "right_fist": 7,
+          "left_fist": 8
+        }
+      },
+      {
+        "file": "S008/S008R07.edf",
+        "subject": "S008",
+        "run": "R07",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "right_fist": 7,
+          "left_fist": 8
+        }
+      },
+      {
+        "file": "S009/S009R03.edf",
+        "subject": "S009",
+        "run": "R03",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "left_fist": 7,
+          "right_fist": 8
+        }
+      },
+      {
+        "file": "S009/S009R07.edf",
+        "subject": "S009",
+        "run": "R07",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "left_fist": 7,
+          "right_fist": 8
+        }
+      },
+      {
+        "file": "S010/S010R03.edf",
+        "subject": "S010",
+        "run": "R03",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "left_fist": 7,
+          "right_fist": 8
+        }
+      },
+      {
+        "file": "S010/S010R07.edf",
+        "subject": "S010",
+        "run": "R07",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "left_fist": 7,
+          "right_fist": 8
+        }
+      },
+      {
+        "file": "S010/S010R11.edf",
+        "subject": "S010",
+        "run": "R11",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "right_fist": 8,
+          "left_fist": 7
+        }
+      },
+      {
+        "file": "S011/S011R03.edf",
+        "subject": "S011",
+        "run": "R03",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "left_fist": 8,
+          "right_fist": 7
+        }
+      },
+      {
+        "file": "S011/S011R07.edf",
+        "subject": "S011",
+        "run": "R07",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "right_fist": 7,
+          "left_fist": 8
+        }
+      },
+      {
+        "file": "S011/S011R11.edf",
+        "subject": "S011",
+        "run": "R11",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "right_fist": 8,
+          "left_fist": 7
+        }
+      },
+      {
+        "file": "S012/S012R03.edf",
+        "subject": "S012",
+        "run": "R03",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "right_fist": 8,
+          "left_fist": 7
+        }
+      },
+      {
+        "file": "S012/S012R07.edf",
+        "subject": "S012",
+        "run": "R07",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "left_fist": 7,
+          "right_fist": 8
+        }
+      },
+      {
+        "file": "S012/S012R11.edf",
+        "subject": "S012",
+        "run": "R11",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "right_fist": 8,
+          "left_fist": 7
+        }
+      },
+      {
+        "file": "S013/S013R03.edf",
+        "subject": "S013",
+        "run": "R03",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "right_fist": 8,
+          "left_fist": 7
+        }
+      },
+      {
+        "file": "S013/S013R07.edf",
+        "subject": "S013",
+        "run": "R07",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "left_fist": 7,
+          "right_fist": 8
+        }
+      },
+      {
+        "file": "S013/S013R11.edf",
+        "subject": "S013",
+        "run": "R11",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "left_fist": 7,
+          "right_fist": 8
+        }
+      },
+      {
+        "file": "S014/S014R03.edf",
+        "subject": "S014",
+        "run": "R03",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "right_fist": 7,
+          "left_fist": 8
+        }
+      },
+      {
+        "file": "S014/S014R07.edf",
+        "subject": "S014",
+        "run": "R07",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "left_fist": 8,
+          "right_fist": 7
+        }
+      },
+      {
+        "file": "S014/S014R11.edf",
+        "subject": "S014",
+        "run": "R11",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "right_fist": 8,
+          "left_fist": 7
+        }
+      },
+      {
+        "file": "S015/S015R03.edf",
+        "subject": "S015",
+        "run": "R03",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "right_fist": 7,
+          "left_fist": 8
+        }
+      },
+      {
+        "file": "S015/S015R07.edf",
+        "subject": "S015",
+        "run": "R07",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "left_fist": 8,
+          "right_fist": 7
+        }
+      },
+      {
+        "file": "S015/S015R11.edf",
+        "subject": "S015",
+        "run": "R11",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "right_fist": 8,
+          "left_fist": 7
+        }
+      },
+      {
+        "file": "S016/S016R03.edf",
+        "subject": "S016",
+        "run": "R03",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "left_fist": 7,
+          "right_fist": 8
+        }
+      },
+      {
+        "file": "S016/S016R07.edf",
+        "subject": "S016",
+        "run": "R07",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "right_fist": 7,
+          "left_fist": 8
+        }
+      },
+      {
+        "file": "S016/S016R11.edf",
+        "subject": "S016",
+        "run": "R11",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "right_fist": 8,
+          "left_fist": 7
+        }
+      },
+      {
+        "file": "S017/S017R03.edf",
+        "subject": "S017",
+        "run": "R03",
+        "channels": 64,
+        "sampleRate": 160.0,
+        "durationSeconds": 123.0,
+        "annotations": 30,
+        "epochsKept": 15,
+        "epochsDropped": {
+          "out_of_range": 0,
+          "artifact": 0,
+          "overlap": 0,
+          "label": 15,
+          "empty": 0
+        },
+        "classes": {
+          "left_fist": 7,
+          "right_fist": 8
+        }
+      }
+    ]
+  },
+  "montage": {
+    "channels": [
+      "C3",
+      "C4",
+      "CZ",
+      "CP3",
+      "CP4",
+      "CPZ",
+      "FC3",
+      "FC4",
+      "FCZ",
+      "C1",
+      "C2",
+      "F3",
+      "F4",
+      "P3",
+      "P4"
+    ],
+    "channelCount": 15,
+    "sampleRate": 160.0,
+    "samplesTotal": 789120,
+    "epochSeconds": 3.0,
+    "epochsTotal": 600,
+    "classCounts": {
+      "left_fist": 296,
+      "right_fist": 304
+    }
+  },
+  "preprocessing": {
+    "line_freqs": [
+      50.0
+    ],
+    "line_q": 30.0,
+    "bandpass_low": 0.5,
+    "bandpass_high": 45.0,
+    "bandpass_order": 4,
+    "amplitude_threshold_uv": 500.0,
+    "flatline_std_uv": 1e-06,
+    "flatline_window_s": 1.0,
+    "reference": "average"
+  },
+  "epoching": {
+    "tmin": 0.5,
+    "tmax": 3.5,
+    "max_artifact_fraction": 0.1,
+    "min_guard_seconds": 0.0
+  },
+  "classifier": {
+    "pipeline": "CSP + shrinkage LDA",
+    "cspComponents": 4,
+    "featureBand": "8-30 Hz",
+    "rejectBelow": 0.6,
+    "modelFiles": [
+      "data\\models\\S001_motor-imagery-v1.npz",
+      "data\\models\\S002_motor-imagery-v1.npz",
+      "data\\models\\S003_motor-imagery-v1.npz",
+      "data\\models\\S004_motor-imagery-v1.npz",
+      "data\\models\\S005_motor-imagery-v1.npz",
+      "data\\models\\S006_motor-imagery-v1.npz",
+      "data\\models\\S007_motor-imagery-v1.npz",
+      "data\\models\\S008_motor-imagery-v1.npz",
+      "data\\models\\S009_motor-imagery-v1.npz",
+      "data\\models\\S010_motor-imagery-v1.npz",
+      "data\\models\\S011_motor-imagery-v1.npz",
+      "data\\models\\S012_motor-imagery-v1.npz",
+      "data\\models\\S013_motor-imagery-v1.npz",
+      "data\\models\\S014_motor-imagery-v1.npz",
+      "data\\models\\S015_motor-imagery-v1.npz",
+      "data\\models\\S016_motor-imagery-v1.npz"
+    ]
+  },
+  "results": {
+    "withinRunTemporalSplit": {
+      "subjects": 17,
+      "meanBalancedAccuracy": 0.6906045751633987,
+      "medianBalancedAccuracy": 0.7222222222222222,
+      "minBalancedAccuracy": 0.41666666666666663,
+      "maxBalancedAccuracy": 1.0,
+      "subjectsAboveChance": 13,
+      "meanAcceptedBalancedAccuracy": 0.7211251167133519,
+      "meanRejectionRate": 0.13137254901960785,
+      "totalTestTrials": 200,
+      "perSubject": [
+        {
+          "subject": "S001",
+          "split": "temporal-block (train=70% of each run)",
+          "trainTrials": 20,
+          "testTrials": 10,
+          "trainClasses": {
+            "left_fist": 10,
+            "right_fist": 10
+          },
+          "testClasses": {
+            "left_fist": 4,
+            "right_fist": 6
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                3,
+                1
+              ],
+              [
+                0,
+                6
+              ]
+            ],
+            "balanced_accuracy": 0.875,
+            "accuracy": 0.9,
+            "n": 10
+          },
+          "rejection": {
+            "rate": 0.1,
+            "accepted": 9,
+            "rejected": 1,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.8333333333333333,
+            "allTrials": 0.875
+          },
+          "notes": [
+            "Within-run temporal split. Weaker evidence than run holdout: adjacent trials are correlated in time."
+          ],
+          "permutation": {
+            "observed": 0.6696428571428572,
+            "pValue": 0.22538730634682658,
+            "nullMean": 0.49915178571428576,
+            "nullP95": 0.6696428571428572,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S002",
+          "split": "temporal-block (train=70% of each run)",
+          "trainTrials": 20,
+          "testTrials": 10,
+          "trainClasses": {
+            "right_fist": 10,
+            "left_fist": 10
+          },
+          "testClasses": {
+            "right_fist": 5,
+            "left_fist": 5
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                4,
+                1
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            "balanced_accuracy": 0.8,
+            "accuracy": 0.8,
+            "n": 10
+          },
+          "rejection": {
+            "rate": 0.1,
+            "accepted": 9,
+            "rejected": 1,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.775,
+            "allTrials": 0.8
+          },
+          "notes": [
+            "Within-run temporal split. Weaker evidence than run holdout: adjacent trials are correlated in time."
+          ],
+          "permutation": {
+            "observed": 0.6785714285714286,
+            "pValue": 0.18140929535232383,
+            "nullMean": 0.49937500000000007,
+            "nullP95": 0.6785714285714286,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S003",
+          "split": "temporal-block (train=70% of each run)",
+          "trainTrials": 20,
+          "testTrials": 10,
+          "trainClasses": {
+            "left_fist": 10,
+            "right_fist": 10
+          },
+          "testClasses": {
+            "right_fist": 5,
+            "left_fist": 5
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                2,
+                3
+              ],
+              [
+                2,
+                3
+              ]
+            ],
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.5,
+            "n": 10
+          },
+          "rejection": {
+            "rate": 0.3,
+            "accepted": 7,
+            "rejected": 3,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.75,
+            "allTrials": 0.5
+          },
+          "notes": [
+            "Within-run temporal split. Weaker evidence than run holdout: adjacent trials are correlated in time."
+          ],
+          "permutation": {
+            "observed": 0.5178571428571428,
+            "pValue": 0.6661669165417291,
+            "nullMean": 0.5019196428571427,
+            "nullP95": 0.6517857142857143,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S004",
+          "split": "temporal-block (train=70% of each run)",
+          "trainTrials": 20,
+          "testTrials": 10,
+          "trainClasses": {
+            "left_fist": 10,
+            "right_fist": 10
+          },
+          "testClasses": {
+            "left_fist": 6,
+            "right_fist": 4
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                6,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ],
+            "balanced_accuracy": 0.75,
+            "accuracy": 0.8,
+            "n": 10
+          },
+          "rejection": {
+            "rate": 0.0,
+            "accepted": 10,
+            "rejected": 0,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.75,
+            "allTrials": 0.75
+          },
+          "notes": [
+            "Within-run temporal split. Weaker evidence than run holdout: adjacent trials are correlated in time."
+          ],
+          "permutation": {
+            "observed": 0.9285714285714286,
+            "pValue": 0.0024987506246876563,
+            "nullMean": 0.4978571428571429,
+            "nullP95": 0.6607142857142857,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S005",
+          "split": "temporal-block (train=70% of each run)",
+          "trainTrials": 20,
+          "testTrials": 10,
+          "trainClasses": {
+            "right_fist": 10,
+            "left_fist": 10
+          },
+          "testClasses": {
+            "right_fist": 5,
+            "left_fist": 5
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                3,
+                2
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.5,
+            "n": 10
+          },
+          "rejection": {
+            "rate": 0.0,
+            "accepted": 10,
+            "rejected": 0,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.5,
+            "allTrials": 0.5
+          },
+          "notes": [
+            "Within-run temporal split. Weaker evidence than run holdout: adjacent trials are correlated in time."
+          ],
+          "permutation": {
+            "observed": 0.6607142857142857,
+            "pValue": 0.22088955522238882,
+            "nullMean": 0.5003348214285714,
+            "nullP95": 0.6607142857142857,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S006",
+          "split": "temporal-block (train=70% of each run)",
+          "trainTrials": 20,
+          "testTrials": 10,
+          "trainClasses": {
+            "left_fist": 10,
+            "right_fist": 10
+          },
+          "testClasses": {
+            "right_fist": 5,
+            "left_fist": 5
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                2,
+                3
+              ],
+              [
+                1,
+                4
+              ]
+            ],
+            "balanced_accuracy": 0.6000000000000001,
+            "accuracy": 0.6,
+            "n": 10
+          },
+          "rejection": {
+            "rate": 0.3,
+            "accepted": 7,
+            "rejected": 3,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.6666666666666666,
+            "allTrials": 0.6000000000000001
+          },
+          "notes": [
+            "Within-run temporal split. Weaker evidence than run holdout: adjacent trials are correlated in time."
+          ],
+          "permutation": {
+            "observed": 0.39285714285714285,
+            "pValue": 0.9185407296351824,
+            "nullMean": 0.5010044642857143,
+            "nullP95": 0.6607142857142857,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S007",
+          "split": "temporal-block (train=70% of each run)",
+          "trainTrials": 20,
+          "testTrials": 10,
+          "trainClasses": {
+            "left_fist": 10,
+            "right_fist": 10
+          },
+          "testClasses": {
+            "right_fist": 5,
+            "left_fist": 5
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                5,
+                0
+              ],
+              [
+                0,
+                5
+              ]
+            ],
+            "balanced_accuracy": 1.0,
+            "accuracy": 1.0,
+            "n": 10
+          },
+          "rejection": {
+            "rate": 0.0,
+            "accepted": 10,
+            "rejected": 0,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 1.0,
+            "allTrials": 1.0
+          },
+          "notes": [
+            "Within-run temporal split. Weaker evidence than run holdout: adjacent trials are correlated in time."
+          ],
+          "permutation": {
+            "observed": 0.9285714285714286,
+            "pValue": 0.0014992503748125937,
+            "nullMean": 0.5016741071428572,
+            "nullP95": 0.6607142857142857,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S008",
+          "split": "temporal-block (train=70% of each run)",
+          "trainTrials": 20,
+          "testTrials": 10,
+          "trainClasses": {
+            "right_fist": 10,
+            "left_fist": 10
+          },
+          "testClasses": {
+            "right_fist": 4,
+            "left_fist": 6
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                5,
+                1
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            "balanced_accuracy": 0.5416666666666667,
+            "accuracy": 0.6,
+            "n": 10
+          },
+          "rejection": {
+            "rate": 0.1,
+            "accepted": 9,
+            "rejected": 1,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.5833333333333334,
+            "allTrials": 0.5416666666666667
+          },
+          "notes": [
+            "Within-run temporal split. Weaker evidence than run holdout: adjacent trials are correlated in time."
+          ],
+          "permutation": {
+            "observed": 0.6071428571428572,
+            "pValue": 0.36481759120439783,
+            "nullMean": 0.49765625,
+            "nullP95": 0.7410714285714286,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S009",
+          "split": "temporal-block (train=70% of each run)",
+          "trainTrials": 20,
+          "testTrials": 10,
+          "trainClasses": {
+            "left_fist": 10,
+            "right_fist": 10
+          },
+          "testClasses": {
+            "left_fist": 4,
+            "right_fist": 6
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                3,
+                1
+              ],
+              [
+                1,
+                5
+              ]
+            ],
+            "balanced_accuracy": 0.7916666666666667,
+            "accuracy": 0.8,
+            "n": 10
+          },
+          "rejection": {
+            "rate": 0.0,
+            "accepted": 10,
+            "rejected": 0,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.7916666666666667,
+            "allTrials": 0.7916666666666667
+          },
+          "notes": [
+            "Within-run temporal split. Weaker evidence than run holdout: adjacent trials are correlated in time."
+          ],
+          "permutation": {
+            "observed": 0.7232142857142857,
+            "pValue": 0.10194902548725637,
+            "nullMean": 0.5016964285714287,
+            "nullP95": 0.7232142857142857,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S010",
+          "split": "temporal-block (train=70% of each run)",
+          "trainTrials": 30,
+          "testTrials": 15,
+          "trainClasses": {
+            "left_fist": 15,
+            "right_fist": 15
+          },
+          "testClasses": {
+            "right_fist": 9,
+            "left_fist": 6
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                5,
+                1
+              ],
+              [
+                1,
+                8
+              ]
+            ],
+            "balanced_accuracy": 0.8611111111111112,
+            "accuracy": 0.8666666666666667,
+            "n": 15
+          },
+          "rejection": {
+            "rate": 0.26666666666666666,
+            "accepted": 11,
+            "rejected": 4,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.9,
+            "allTrials": 0.8611111111111112
+          },
+          "notes": [
+            "Within-run temporal split. Weaker evidence than run holdout: adjacent trials are correlated in time."
+          ],
+          "permutation": {
+            "observed": 0.7857142857142857,
+            "pValue": 0.019490254872563718,
+            "nullMean": 0.5030580357142856,
+            "nullP95": 0.6517857142857143,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S011",
+          "split": "temporal-block (train=70% of each run)",
+          "trainTrials": 30,
+          "testTrials": 15,
+          "trainClasses": {
+            "left_fist": 15,
+            "right_fist": 15
+          },
+          "testClasses": {
+            "left_fist": 8,
+            "right_fist": 7
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                2,
+                6
+              ],
+              [
+                2,
+                5
+              ]
+            ],
+            "balanced_accuracy": 0.48214285714285715,
+            "accuracy": 0.4666666666666667,
+            "n": 15
+          },
+          "rejection": {
+            "rate": 0.13333333333333333,
+            "accepted": 13,
+            "rejected": 2,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.47619047619047616,
+            "allTrials": 0.48214285714285715
+          },
+          "notes": [
+            "Within-run temporal split. Weaker evidence than run holdout: adjacent trials are correlated in time."
+          ],
+          "permutation": {
+            "observed": 0.5535714285714286,
+            "pValue": 0.5452273863068465,
+            "nullMean": 0.4991294642857142,
+            "nullP95": 0.6875,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S012",
+          "split": "temporal-block (train=70% of each run)",
+          "trainTrials": 30,
+          "testTrials": 15,
+          "trainClasses": {
+            "right_fist": 15,
+            "left_fist": 15
+          },
+          "testClasses": {
+            "left_fist": 6,
+            "right_fist": 9
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                3,
+                3
+              ],
+              [
+                1,
+                8
+              ]
+            ],
+            "balanced_accuracy": 0.6944444444444444,
+            "accuracy": 0.7333333333333333,
+            "n": 15
+          },
+          "rejection": {
+            "rate": 0.13333333333333333,
+            "accepted": 13,
+            "rejected": 2,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.7375,
+            "allTrials": 0.6944444444444444
+          },
+          "notes": [
+            "Within-run temporal split. Weaker evidence than run holdout: adjacent trials are correlated in time."
+          ],
+          "permutation": {
+            "observed": 0.5089285714285714,
+            "pValue": 0.7321339330334833,
+            "nullMean": 0.4998214285714284,
+            "nullP95": 0.6428571428571428,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S013",
+          "split": "temporal-block (train=70% of each run)",
+          "trainTrials": 30,
+          "testTrials": 15,
+          "trainClasses": {
+            "right_fist": 15,
+            "left_fist": 15
+          },
+          "testClasses": {
+            "left_fist": 6,
+            "right_fist": 9
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                4,
+                2
+              ],
+              [
+                2,
+                7
+              ]
+            ],
+            "balanced_accuracy": 0.7222222222222222,
+            "accuracy": 0.7333333333333333,
+            "n": 15
+          },
+          "rejection": {
+            "rate": 0.13333333333333333,
+            "accepted": 13,
+            "rejected": 2,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.6388888888888888,
+            "allTrials": 0.7222222222222222
+          },
+          "notes": [
+            "Within-run temporal split. Weaker evidence than run holdout: adjacent trials are correlated in time."
+          ],
+          "permutation": {
+            "observed": 0.6875,
+            "pValue": 0.127936031984008,
+            "nullMean": 0.5022098214285714,
+            "nullP95": 0.6875,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S014",
+          "split": "temporal-block (train=70% of each run)",
+          "trainTrials": 30,
+          "testTrials": 15,
+          "trainClasses": {
+            "right_fist": 15,
+            "left_fist": 15
+          },
+          "testClasses": {
+            "left_fist": 8,
+            "right_fist": 7
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                7,
+                1
+              ],
+              [
+                3,
+                4
+              ]
+            ],
+            "balanced_accuracy": 0.7232142857142857,
+            "accuracy": 0.7333333333333333,
+            "n": 15
+          },
+          "rejection": {
+            "rate": 0.0,
+            "accepted": 15,
+            "rejected": 0,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.7232142857142857,
+            "allTrials": 0.7232142857142857
+          },
+          "notes": [
+            "Within-run temporal split. Weaker evidence than run holdout: adjacent trials are correlated in time."
+          ],
+          "permutation": {
+            "observed": 0.6607142857142857,
+            "pValue": 0.22638680659670166,
+            "nullMean": 0.5000000000000001,
+            "nullP95": 0.6607142857142857,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S015",
+          "split": "temporal-block (train=70% of each run)",
+          "trainTrials": 30,
+          "testTrials": 15,
+          "trainClasses": {
+            "right_fist": 15,
+            "left_fist": 15
+          },
+          "testClasses": {
+            "left_fist": 8,
+            "right_fist": 7
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                6,
+                2
+              ],
+              [
+                1,
+                6
+              ]
+            ],
+            "balanced_accuracy": 0.8035714285714286,
+            "accuracy": 0.8,
+            "n": 15
+          },
+          "rejection": {
+            "rate": 0.3333333333333333,
+            "accepted": 10,
+            "rejected": 5,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.9166666666666667,
+            "allTrials": 0.8035714285714286
+          },
+          "notes": [
+            "Within-run temporal split. Weaker evidence than run holdout: adjacent trials are correlated in time."
+          ],
+          "permutation": {
+            "observed": 0.6160714285714286,
+            "pValue": 0.335832083958021,
+            "nullMean": 0.49915178571428565,
+            "nullP95": 0.6160714285714286,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S016",
+          "split": "temporal-block (train=70% of each run)",
+          "trainTrials": 30,
+          "testTrials": 15,
+          "trainClasses": {
+            "left_fist": 15,
+            "right_fist": 15
+          },
+          "testClasses": {
+            "right_fist": 8,
+            "left_fist": 7
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                6,
+                1
+              ],
+              [
+                4,
+                4
+              ]
+            ],
+            "balanced_accuracy": 0.6785714285714286,
+            "accuracy": 0.6666666666666666,
+            "n": 15
+          },
+          "rejection": {
+            "rate": 0.3333333333333333,
+            "accepted": 10,
+            "rejected": 5,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.8,
+            "allTrials": 0.6785714285714286
+          },
+          "notes": [
+            "Within-run temporal split. Weaker evidence than run holdout: adjacent trials are correlated in time."
+          ],
+          "permutation": {
+            "observed": 0.5982142857142857,
+            "pValue": 0.4027986006996502,
+            "nullMean": 0.5015178571428572,
+            "nullP95": 0.7321428571428572,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S017",
+          "split": "temporal-block (train=70% of each run)",
+          "trainTrials": 10,
+          "testTrials": 5,
+          "trainClasses": {
+            "left_fist": 5,
+            "right_fist": 5
+          },
+          "testClasses": {
+            "left_fist": 2,
+            "right_fist": 3
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "balanced_accuracy": 0.41666666666666663,
+            "accuracy": 0.4,
+            "n": 5
+          },
+          "rejection": {
+            "rate": 0.0,
+            "accepted": 5,
+            "rejected": 0,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.41666666666666663,
+            "allTrials": 0.41666666666666663
+          },
+          "notes": [
+            "Within-run temporal split. Weaker evidence than run holdout: adjacent trials are correlated in time."
+          ],
+          "permutation": null
+        }
+      ]
+    },
+    "crossSessionRunHoldout": {
+      "subjects": 16,
+      "meanBalancedAccuracy": 0.6545543507669866,
+      "medianBalancedAccuracy": 0.622470238095238,
+      "minBalancedAccuracy": 0.5,
+      "maxBalancedAccuracy": 0.8973214285714286,
+      "subjectsAboveChance": 15,
+      "meanAcceptedBalancedAccuracy": 0.6448350694444445,
+      "meanRejectionRate": 0.11249999999999999,
+      "totalTestTrials": 585,
+      "perSubject": [
+        {
+          "subject": "S001",
+          "split": "leave-one-run-out (2 folds)",
+          "trainTrials": 15,
+          "testTrials": 30,
+          "trainClasses": {
+            "right_fist": 8,
+            "left_fist": 7
+          },
+          "testClasses": {
+            "left_fist": 7,
+            "right_fist": 8
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                8,
+                6
+              ],
+              [
+                3,
+                13
+              ]
+            ],
+            "balanced_accuracy": 0.6919642857142857,
+            "accuracy": 0.7,
+            "n": 30
+          },
+          "rejection": {
+            "rate": 0.13333333333333333,
+            "accepted": 26,
+            "rejected": 4,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.6095238095238096,
+            "allTrials": 0.6919642857142857
+          },
+          "notes": [
+            "Leave-one-run-out over 2 held-out runs; pooled confusion matrix.",
+            "All trials are used for testing exactly once and never train the fold that tests them."
+          ],
+          "permutation": {
+            "observed": 0.6696428571428572,
+            "pValue": 0.22538730634682658,
+            "nullMean": 0.49915178571428576,
+            "nullP95": 0.6696428571428572,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S002",
+          "split": "leave-one-run-out (2 folds)",
+          "trainTrials": 15,
+          "testTrials": 30,
+          "trainClasses": {
+            "left_fist": 8,
+            "right_fist": 7
+          },
+          "testClasses": {
+            "right_fist": 8,
+            "left_fist": 7
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                11,
+                4
+              ],
+              [
+                7,
+                8
+              ]
+            ],
+            "balanced_accuracy": 0.6333333333333333,
+            "accuracy": 0.6333333333333333,
+            "n": 30
+          },
+          "rejection": {
+            "rate": 0.06666666666666667,
+            "accepted": 28,
+            "rejected": 2,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.6696428571428571,
+            "allTrials": 0.6333333333333333
+          },
+          "notes": [
+            "Leave-one-run-out over 2 held-out runs; pooled confusion matrix.",
+            "All trials are used for testing exactly once and never train the fold that tests them."
+          ],
+          "permutation": {
+            "observed": 0.6785714285714286,
+            "pValue": 0.18140929535232383,
+            "nullMean": 0.49937500000000007,
+            "nullP95": 0.6785714285714286,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S003",
+          "split": "leave-one-run-out (2 folds)",
+          "trainTrials": 15,
+          "testTrials": 30,
+          "trainClasses": {
+            "right_fist": 8,
+            "left_fist": 7
+          },
+          "testClasses": {
+            "left_fist": 8,
+            "right_fist": 7
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                3,
+                12
+              ],
+              [
+                3,
+                12
+              ]
+            ],
+            "balanced_accuracy": 0.5,
+            "accuracy": 0.5,
+            "n": 30
+          },
+          "rejection": {
+            "rate": 0.1,
+            "accepted": 27,
+            "rejected": 3,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.5,
+            "allTrials": 0.5
+          },
+          "notes": [
+            "Leave-one-run-out over 2 held-out runs; pooled confusion matrix.",
+            "All trials are used for testing exactly once and never train the fold that tests them."
+          ],
+          "permutation": {
+            "observed": 0.5178571428571428,
+            "pValue": 0.6661669165417291,
+            "nullMean": 0.5019196428571427,
+            "nullP95": 0.6517857142857143,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S004",
+          "split": "leave-one-run-out (2 folds)",
+          "trainTrials": 15,
+          "testTrials": 30,
+          "trainClasses": {
+            "left_fist": 8,
+            "right_fist": 7
+          },
+          "testClasses": {
+            "left_fist": 8,
+            "right_fist": 7
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                15,
+                1
+              ],
+              [
+                2,
+                12
+              ]
+            ],
+            "balanced_accuracy": 0.8973214285714286,
+            "accuracy": 0.9,
+            "n": 30
+          },
+          "rejection": {
+            "rate": 0.1,
+            "accepted": 27,
+            "rejected": 3,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.8770833333333334,
+            "allTrials": 0.8973214285714286
+          },
+          "notes": [
+            "Leave-one-run-out over 2 held-out runs; pooled confusion matrix.",
+            "All trials are used for testing exactly once and never train the fold that tests them."
+          ],
+          "permutation": {
+            "observed": 0.9285714285714286,
+            "pValue": 0.0024987506246876563,
+            "nullMean": 0.4978571428571429,
+            "nullP95": 0.6607142857142857,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S005",
+          "split": "leave-one-run-out (2 folds)",
+          "trainTrials": 15,
+          "testTrials": 30,
+          "trainClasses": {
+            "left_fist": 7,
+            "right_fist": 8
+          },
+          "testClasses": {
+            "right_fist": 7,
+            "left_fist": 8
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                6,
+                9
+              ],
+              [
+                3,
+                12
+              ]
+            ],
+            "balanced_accuracy": 0.6000000000000001,
+            "accuracy": 0.6,
+            "n": 30
+          },
+          "rejection": {
+            "rate": 0.1,
+            "accepted": 27,
+            "rejected": 3,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.6410714285714285,
+            "allTrials": 0.6000000000000001
+          },
+          "notes": [
+            "Leave-one-run-out over 2 held-out runs; pooled confusion matrix.",
+            "All trials are used for testing exactly once and never train the fold that tests them."
+          ],
+          "permutation": {
+            "observed": 0.6607142857142857,
+            "pValue": 0.22088955522238882,
+            "nullMean": 0.5003348214285714,
+            "nullP95": 0.6607142857142857,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S006",
+          "split": "leave-one-run-out (2 folds)",
+          "trainTrials": 15,
+          "testTrials": 30,
+          "trainClasses": {
+            "right_fist": 7,
+            "left_fist": 8
+          },
+          "testClasses": {
+            "left_fist": 7,
+            "right_fist": 8
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                10,
+                5
+              ],
+              [
+                9,
+                6
+              ]
+            ],
+            "balanced_accuracy": 0.5333333333333333,
+            "accuracy": 0.5333333333333333,
+            "n": 30
+          },
+          "rejection": {
+            "rate": 0.26666666666666666,
+            "accepted": 22,
+            "rejected": 8,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.4017857142857143,
+            "allTrials": 0.5333333333333333
+          },
+          "notes": [
+            "Leave-one-run-out over 2 held-out runs; pooled confusion matrix.",
+            "All trials are used for testing exactly once and never train the fold that tests them."
+          ],
+          "permutation": {
+            "observed": 0.39285714285714285,
+            "pValue": 0.9185407296351824,
+            "nullMean": 0.5010044642857143,
+            "nullP95": 0.6607142857142857,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S007",
+          "split": "leave-one-run-out (2 folds)",
+          "trainTrials": 15,
+          "testTrials": 30,
+          "trainClasses": {
+            "left_fist": 7,
+            "right_fist": 8
+          },
+          "testClasses": {
+            "left_fist": 8,
+            "right_fist": 7
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                11,
+                4
+              ],
+              [
+                2,
+                13
+              ]
+            ],
+            "balanced_accuracy": 0.8,
+            "accuracy": 0.8,
+            "n": 30
+          },
+          "rejection": {
+            "rate": 0.03333333333333333,
+            "accepted": 29,
+            "rejected": 1,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.7991071428571429,
+            "allTrials": 0.8
+          },
+          "notes": [
+            "Leave-one-run-out over 2 held-out runs; pooled confusion matrix.",
+            "All trials are used for testing exactly once and never train the fold that tests them."
+          ],
+          "permutation": {
+            "observed": 0.9285714285714286,
+            "pValue": 0.0014992503748125937,
+            "nullMean": 0.5016741071428572,
+            "nullP95": 0.6607142857142857,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S008",
+          "split": "leave-one-run-out (2 folds)",
+          "trainTrials": 15,
+          "testTrials": 30,
+          "trainClasses": {
+            "right_fist": 7,
+            "left_fist": 8
+          },
+          "testClasses": {
+            "right_fist": 7,
+            "left_fist": 8
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                8,
+                8
+              ],
+              [
+                4,
+                10
+              ]
+            ],
+            "balanced_accuracy": 0.6071428571428572,
+            "accuracy": 0.6,
+            "n": 30
+          },
+          "rejection": {
+            "rate": 0.13333333333333333,
+            "accepted": 26,
+            "rejected": 4,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.6041666666666666,
+            "allTrials": 0.6071428571428572
+          },
+          "notes": [
+            "Leave-one-run-out over 2 held-out runs; pooled confusion matrix.",
+            "All trials are used for testing exactly once and never train the fold that tests them."
+          ],
+          "permutation": {
+            "observed": 0.6071428571428572,
+            "pValue": 0.36481759120439783,
+            "nullMean": 0.49765625,
+            "nullP95": 0.7410714285714286,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S009",
+          "split": "leave-one-run-out (2 folds)",
+          "trainTrials": 15,
+          "testTrials": 30,
+          "trainClasses": {
+            "left_fist": 7,
+            "right_fist": 8
+          },
+          "testClasses": {
+            "left_fist": 7,
+            "right_fist": 8
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                11,
+                3
+              ],
+              [
+                9,
+                7
+              ]
+            ],
+            "balanced_accuracy": 0.6116071428571428,
+            "accuracy": 0.6,
+            "n": 30
+          },
+          "rejection": {
+            "rate": 0.0,
+            "accepted": 30,
+            "rejected": 0,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.6116071428571428,
+            "allTrials": 0.6116071428571428
+          },
+          "notes": [
+            "Leave-one-run-out over 2 held-out runs; pooled confusion matrix.",
+            "All trials are used for testing exactly once and never train the fold that tests them."
+          ],
+          "permutation": {
+            "observed": 0.7232142857142857,
+            "pValue": 0.10194902548725637,
+            "nullMean": 0.5016964285714287,
+            "nullP95": 0.7232142857142857,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S010",
+          "split": "leave-one-run-out (3 folds)",
+          "trainTrials": 30,
+          "testTrials": 45,
+          "trainClasses": {
+            "left_fist": 14,
+            "right_fist": 16
+          },
+          "testClasses": {
+            "left_fist": 7,
+            "right_fist": 8
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                12,
+                9
+              ],
+              [
+                0,
+                24
+              ]
+            ],
+            "balanced_accuracy": 0.7857142857142857,
+            "accuracy": 0.8,
+            "n": 45
+          },
+          "rejection": {
+            "rate": 0.06666666666666667,
+            "accepted": 42,
+            "rejected": 3,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.7777777777777778,
+            "allTrials": 0.7857142857142857
+          },
+          "notes": [
+            "Leave-one-run-out over 3 held-out runs; pooled confusion matrix.",
+            "All trials are used for testing exactly once and never train the fold that tests them."
+          ],
+          "permutation": {
+            "observed": 0.7857142857142857,
+            "pValue": 0.019490254872563718,
+            "nullMean": 0.5030580357142856,
+            "nullP95": 0.6517857142857143,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S011",
+          "split": "leave-one-run-out (3 folds)",
+          "trainTrials": 30,
+          "testTrials": 45,
+          "trainClasses": {
+            "right_fist": 15,
+            "left_fist": 15
+          },
+          "testClasses": {
+            "left_fist": 8,
+            "right_fist": 7
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                15,
+                8
+              ],
+              [
+                14,
+                8
+              ]
+            ],
+            "balanced_accuracy": 0.5079051383399209,
+            "accuracy": 0.5111111111111111,
+            "n": 45
+          },
+          "rejection": {
+            "rate": 0.2222222222222222,
+            "accepted": 35,
+            "rejected": 10,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.47301587301587295,
+            "allTrials": 0.5079051383399209
+          },
+          "notes": [
+            "Leave-one-run-out over 3 held-out runs; pooled confusion matrix.",
+            "All trials are used for testing exactly once and never train the fold that tests them."
+          ],
+          "permutation": {
+            "observed": 0.5535714285714286,
+            "pValue": 0.5452273863068465,
+            "nullMean": 0.4991294642857142,
+            "nullP95": 0.6875,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S012",
+          "split": "leave-one-run-out (3 folds)",
+          "trainTrials": 30,
+          "testTrials": 45,
+          "trainClasses": {
+            "left_fist": 14,
+            "right_fist": 16
+          },
+          "testClasses": {
+            "right_fist": 8,
+            "left_fist": 7
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                10,
+                11
+              ],
+              [
+                7,
+                17
+              ]
+            ],
+            "balanced_accuracy": 0.5922619047619048,
+            "accuracy": 0.6,
+            "n": 45
+          },
+          "rejection": {
+            "rate": 0.13333333333333333,
+            "accepted": 39,
+            "rejected": 6,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.5863095238095238,
+            "allTrials": 0.5922619047619048
+          },
+          "notes": [
+            "Leave-one-run-out over 3 held-out runs; pooled confusion matrix.",
+            "All trials are used for testing exactly once and never train the fold that tests them."
+          ],
+          "permutation": {
+            "observed": 0.5089285714285714,
+            "pValue": 0.7321339330334833,
+            "nullMean": 0.4998214285714284,
+            "nullP95": 0.6428571428571428,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S013",
+          "split": "leave-one-run-out (3 folds)",
+          "trainTrials": 30,
+          "testTrials": 45,
+          "trainClasses": {
+            "left_fist": 14,
+            "right_fist": 16
+          },
+          "testClasses": {
+            "right_fist": 8,
+            "left_fist": 7
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                14,
+                7
+              ],
+              [
+                6,
+                18
+              ]
+            ],
+            "balanced_accuracy": 0.7083333333333333,
+            "accuracy": 0.7111111111111111,
+            "n": 45
+          },
+          "rejection": {
+            "rate": 0.13333333333333333,
+            "accepted": 39,
+            "rejected": 6,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.6865079365079364,
+            "allTrials": 0.7083333333333333
+          },
+          "notes": [
+            "Leave-one-run-out over 3 held-out runs; pooled confusion matrix.",
+            "All trials are used for testing exactly once and never train the fold that tests them."
+          ],
+          "permutation": {
+            "observed": 0.6875,
+            "pValue": 0.127936031984008,
+            "nullMean": 0.5022098214285714,
+            "nullP95": 0.6875,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S014",
+          "split": "leave-one-run-out (3 folds)",
+          "trainTrials": 30,
+          "testTrials": 45,
+          "trainClasses": {
+            "left_fist": 15,
+            "right_fist": 15
+          },
+          "testClasses": {
+            "right_fist": 7,
+            "left_fist": 8
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                16,
+                7
+              ],
+              [
+                3,
+                19
+              ]
+            ],
+            "balanced_accuracy": 0.7796442687747036,
+            "accuracy": 0.7777777777777778,
+            "n": 45
+          },
+          "rejection": {
+            "rate": 0.06666666666666667,
+            "accepted": 42,
+            "rejected": 3,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.7678571428571428,
+            "allTrials": 0.7796442687747036
+          },
+          "notes": [
+            "Leave-one-run-out over 3 held-out runs; pooled confusion matrix.",
+            "All trials are used for testing exactly once and never train the fold that tests them."
+          ],
+          "permutation": {
+            "observed": 0.6607142857142857,
+            "pValue": 0.22638680659670166,
+            "nullMean": 0.5000000000000001,
+            "nullP95": 0.6607142857142857,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S015",
+          "split": "leave-one-run-out (3 folds)",
+          "trainTrials": 30,
+          "testTrials": 45,
+          "trainClasses": {
+            "left_fist": 15,
+            "right_fist": 15
+          },
+          "testClasses": {
+            "right_fist": 7,
+            "left_fist": 8
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                16,
+                7
+              ],
+              [
+                8,
+                14
+              ]
+            ],
+            "balanced_accuracy": 0.6660079051383399,
+            "accuracy": 0.6666666666666666,
+            "n": 45
+          },
+          "rejection": {
+            "rate": 0.1111111111111111,
+            "accepted": 40,
+            "rejected": 5,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.6984126984126985,
+            "allTrials": 0.6660079051383399
+          },
+          "notes": [
+            "Leave-one-run-out over 3 held-out runs; pooled confusion matrix.",
+            "All trials are used for testing exactly once and never train the fold that tests them."
+          ],
+          "permutation": {
+            "observed": 0.6160714285714286,
+            "pValue": 0.335832083958021,
+            "nullMean": 0.49915178571428565,
+            "nullP95": 0.6160714285714286,
+            "permutations": 2000
+          }
+        },
+        {
+          "subject": "S016",
+          "split": "leave-one-run-out (3 folds)",
+          "trainTrials": 30,
+          "testTrials": 45,
+          "trainClasses": {
+            "right_fist": 15,
+            "left_fist": 15
+          },
+          "testClasses": {
+            "left_fist": 7,
+            "right_fist": 8
+          },
+          "confusion": {
+            "labels": [
+              "left_fist",
+              "right_fist"
+            ],
+            "matrix": [
+              [
+                15,
+                7
+              ],
+              [
+                13,
+                10
+              ]
+            ],
+            "balanced_accuracy": 0.558300395256917,
+            "accuracy": 0.5555555555555556,
+            "n": 45
+          },
+          "rejection": {
+            "rate": 0.13333333333333333,
+            "accepted": 39,
+            "rejected": 6,
+            "threshold": 0.6
+          },
+          "balancedAccuracy": {
+            "acceptedOnly": 0.6134920634920634,
+            "allTrials": 0.558300395256917
+          },
+          "notes": [
+            "Leave-one-run-out over 3 held-out runs; pooled confusion matrix.",
+            "All trials are used for testing exactly once and never train the fold that tests them."
+          ],
+          "permutation": {
+            "observed": 0.5982142857142857,
+            "pValue": 0.4027986006996502,
+            "nullMean": 0.5015178571428572,
+            "nullP95": 0.7321428571428572,
+            "permutations": 2000
+          }
+        }
+      ]
+    }
+  },
+  "latency": {
+    "dataLoadSeconds": 2.916,
+    "modelFitAndEvaluateSeconds": 1.887,
+    "totalExperimentSeconds": 4.806,
+    "files": 40,
+    "perFileSeconds": 0.073
+  }
+}

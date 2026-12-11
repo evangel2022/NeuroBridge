@@ -1,0 +1,73 @@
+{
+  "generatedAt": "2026-12-10T13:28:43",
+  "checks": [
+    {
+      "check": "1. data provenance and licence",
+      "passed": true,
+      "evidence": "20/20 files SHA-256 verified against the publisher list; licence=Open Data Commons Attribution License v1.0 (ODC-By 1.0); doi=10.13026/C28G6P",
+      "severity": "blocking"
+    },
+    {
+      "check": "2. train/test separation",
+      "passed": true,
+      "evidence": "16 evaluable subjects checked, no shared trials; 1 excluded for insufficient runs (S017(1 run))",
+      "severity": "blocking"
+    },
+    {
+      "check": "3. CSP fitted on training data only",
+      "passed": true,
+      "evidence": "CSP.transform(X) takes no labels and is deterministic; filters are stored at fit time from X_train,y_train and only applied afterwards (features changed when training data changed, as expected: max delta 0.505)",
+      "severity": "blocking"
+    },
+    {
+      "check": "4. StandardScaler fitted on training features only",
+      "passed": true,
+      "evidence": "scaler mean matches mean of TRAIN features (max diff 0.00e+00); test features never enter fitting",
+      "severity": "blocking"
+    },
+    {
+      "check": "5. cross-session (run-holdout) independence",
+      "passed": true,
+      "evidence": "held-out run excluded from training for every subject; test set contains exactly one recording session",
+      "severity": "blocking"
+    },
+    {
+      "check": "6. rejection threshold not tuned on test data",
+      "passed": true,
+      "evidence": "run_experiment receives one reject_below and passes it unchanged to every subject (no data-dependent reassignment); CLI default is fixed; the only grid search (config_study.py) is scoped to development subjects with a disjoint held-out set",
+      "severity": "blocking"
+    },
+    {
+      "check": "7a. published aggregate metrics present",
+      "passed": true,
+      "evidence": "cross-session BA=0.6546, within-run BA=0.6906, subjects=16",
+      "severity": "blocking"
+    },
+    {
+      "check": "7b. per-subject models reproduce predictions",
+      "passed": true,
+      "evidence": "16 subjects re-loaded from stored .npz models and re-classified; 0 anomalies",
+      "severity": "blocking"
+    },
+    {
+      "check": "8. per-subject results present for all subjects",
+      "passed": true,
+      "evidence": "16 subjects; 3 individually significant (p<0.05): S004(0.897,p=0.0025), S007(0.800,p=0.0015), S010(0.786,p=0.0195)",
+      "severity": "advisory"
+    },
+    {
+      "check": "9. 0.655 vs 0.691 correctly framed",
+      "passed": true,
+      "evidence": "cross-session=0.655 (primary, 16 subjects), within-run=0.691 (explicitly labelled weak evidence: adjacent trials correlated)",
+      "severity": "blocking"
+    },
+    {
+      "check": "9b. no false claim that the 70% target was met on cross-session",
+      "passed": true,
+      "evidence": "documentation distinguishes within-run (0.691, weaker) from cross-session (0.655)",
+      "severity": "advisory"
+    }
+  ],
+  "blockingFailures": 0,
+  "verdict": "PASS"
+}

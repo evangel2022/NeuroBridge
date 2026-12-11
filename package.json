@@ -1,0 +1,57 @@
+{
+  "name": "neurobridge-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Interactive 3D brain digital twin with real EEG replay, signal processing and BCI motor-imagery classification.",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Lei Meng"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b --noEmit false --emitDeclarationOnly false",
+    "typecheck:app": "tsc -p tsconfig.app.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "tauri": "tauri",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build",
+    "icons": "node scripts/make-icons.cjs",
+    "verify:model": "node scripts/verify-model.cjs",
+    "verify:screens": "node scripts/shoot.cjs",
+    "verify:acceptance": "node scripts/acceptance.cjs",
+    "verify:desktop": "node scripts/inspect-tauri.cjs",
+    "capture:screenshots": "node scripts/capture-screenshots.cjs",
+    "record:demo": "node scripts/record-demo.cjs"
+  },
+  "dependencies": {
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
+    "@tauri-apps/api": "2.13.0",
+    "echarts": "6.1.0",
+    "lucide-react": "1.89.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.5",
+    "@tauri-apps/cli": "2.13.0",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.187.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "playwright-core": "^1.65.2",
+    "tailwindcss": "4.3.5",
+    "typescript": "7.0.2",
+    "vite": "8.4.2",
+    "vitest": "5.1.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

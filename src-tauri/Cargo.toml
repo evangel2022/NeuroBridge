@@ -1,0 +1,27 @@
+[package]
+name = "neurobridge-studio"
+version = "0.1.0"
+description = "Interactive 3D brain digital twin with real EEG replay and BCI classification"
+authors = ["Lei Meng"]
+edition = "2021"
+rust-version = "1.77.2"
+license = "Apache-2.0"
+
+[lib]
+name = "neurobridge_studio_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["webview-data-url"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+panic = "abort"
+strip = true

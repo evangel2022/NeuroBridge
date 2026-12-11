@@ -1,0 +1,76 @@
+{
+  "python": "3.12.14",
+  "runtime": [
+    {
+      "name": "numpy",
+      "installed": true,
+      "version": "2.3.5",
+      "licenseExpression": null,
+      "classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "copyleft": null,
+      "homepage": "homepage, https://numpy.org"
+    },
+    {
+      "name": "scipy",
+      "installed": true,
+      "version": "1.18.1",
+      "licenseExpression": null,
+      "classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "copyleft": null,
+      "homepage": "homepage, https://scipy.org/"
+    },
+    {
+      "name": "scikit-learn",
+      "installed": true,
+      "version": "1.10.0",
+      "licenseExpression": "BSD-3-Clause",
+      "classifiers": [],
+      "copyleft": null,
+      "homepage": "homepage, https://scikit-learn.org"
+    },
+    {
+      "name": "pyedflib",
+      "installed": true,
+      "version": "0.1.42",
+      "licenseExpression": null,
+      "classifiers": [
+        "License :: OSI Approved :: BSD License"
+      ],
+      "copyleft": null,
+      "homepage": "https://github.com/holgern/pyedflib"
+    },
+    {
+      "name": "joblib",
+      "installed": true,
+      "version": "1.6.0",
+      "licenseExpression": "BSD-3-Clause",
+      "classifiers": [],
+      "copyleft": null,
+      "homepage": "Homepage, https://joblib.readthedocs.io"
+    },
+    {
+      "name": "threadpoolctl",
+      "installed": true,
+      "version": "3.8.0",
+      "licenseExpression": "BSD-3-Clause",
+      "classifiers": [],
+      "copyleft": null,
+      "homepage": "homepage, https://github.com/joblib/threadpoolctl"
+    }
+  ],
+  "dev": [
+    {
+      "name": "pytest",
+      "installed": true,
+      "version": "9.2.0",
+      "licenseExpression": "MIT",
+      "classifiers": [],
+      "copyleft": null,
+      "homepage": "Changelog, https://docs.pytest.org/en/stable/changelog.html"
+    }
+  ]
+}

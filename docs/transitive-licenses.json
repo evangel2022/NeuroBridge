@@ -1,0 +1,538 @@
+[
+  {
+    "pkg": "@babel/runtime@7.29.17",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@dimforge/rapier3d-compat@0.12.0",
+    "license": "Apache-2.0"
+  },
+  {
+    "pkg": "@emnapi/core@1.11.3",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@emnapi/runtime@1.11.3",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@emnapi/wasi-threads@1.2.3",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@jridgewell/gen-mapping@0.3.13",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@jridgewell/remapping@2.3.5",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@jridgewell/resolve-uri@3.1.3",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@jridgewell/sourcemap-codec@1.6.0",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@jridgewell/trace-mapping@0.3.31",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@mediapipe/tasks-vision@0.10.17",
+    "license": "Apache-2.0"
+  },
+  {
+    "pkg": "@monogrid/gainmap-js@3.7.5",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@napi-rs/wasm-runtime@1.2.2",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@oxc-project/types@0.161.0",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@react-three/drei@10.7.9",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@react-three/fiber@9.8.2",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@rolldown/binding-win32-x64-msvc@1.4.0",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@rolldown/pluginutils@1.1.2",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@tailwindcss/node@4.3.5",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@tailwindcss/oxide-wasm32-wasi@4.3.5",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@tailwindcss/oxide-win32-x64-msvc@4.3.5",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@tailwindcss/oxide@4.3.5",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@tailwindcss/vite@4.3.5",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@tauri-apps/api@2.13.0",
+    "license": "Apache-2.0 OR MIT"
+  },
+  {
+    "pkg": "@tauri-apps/cli-win32-x64-msvc@2.13.0",
+    "license": "Apache-2.0 OR MIT"
+  },
+  {
+    "pkg": "@tauri-apps/cli@2.13.0",
+    "license": "Apache-2.0 OR MIT"
+  },
+  {
+    "pkg": "@tweenjs/tween.js@23.1.3",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@tybys/wasm-util@0.10.3",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@types/chai@5.2.3",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@types/deep-eql@4.0.2",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@types/draco3d@1.4.10",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@types/estree@1.0.11",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@types/node@26.6.11",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@types/offscreencanvas@2019.7.3",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@types/react-dom@19.3.0",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@types/react-reconciler@0.28.9",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@types/react@19.3.3",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@types/stats.js@0.17.4",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@types/three@0.187.0",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@types/webxr@0.5.24",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@typescript/typescript-win32-x64@7.0.2",
+    "license": "Apache-2.0"
+  },
+  {
+    "pkg": "@use-gesture/core@10.3.1",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@use-gesture/react@10.3.1",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@vitejs/plugin-react@6.3.1",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@vitest/mocker@5.1.2",
+    "license": "MIT"
+  },
+  {
+    "pkg": "@vitest/spy@5.1.2",
+    "license": "MIT"
+  },
+  {
+    "pkg": "assertion-error@2.0.1",
+    "license": "MIT"
+  },
+  {
+    "pkg": "base64-js@1.5.1",
+    "license": "MIT"
+  },
+  {
+    "pkg": "bidi-js@1.1.0",
+    "license": "MIT"
+  },
+  {
+    "pkg": "buffer@6.0.3",
+    "license": "MIT"
+  },
+  {
+    "pkg": "camera-controls@3.1.2",
+    "license": "MIT"
+  },
+  {
+    "pkg": "chai@6.3.0",
+    "license": "MIT"
+  },
+  {
+    "pkg": "cross-env@7.0.3",
+    "license": "MIT"
+  },
+  {
+    "pkg": "cross-spawn@7.1.2",
+    "license": "MIT"
+  },
+  {
+    "pkg": "csstype@3.2.4",
+    "license": "MIT"
+  },
+  {
+    "pkg": "detect-gpu@5.0.70",
+    "license": "MIT"
+  },
+  {
+    "pkg": "detect-libc@2.1.2",
+    "license": "Apache-2.0"
+  },
+  {
+    "pkg": "draco3d@1.5.9",
+    "license": "Apache-2.0"
+  },
+  {
+    "pkg": "echarts@6.1.0",
+    "license": "Apache-2.0"
+  },
+  {
+    "pkg": "enhanced-resolve@5.27.2",
+    "license": "MIT"
+  },
+  {
+    "pkg": "es-module-lexer@2.3.2",
+    "license": "MIT"
+  },
+  {
+    "pkg": "estree-walker@3.0.3",
+    "license": "MIT"
+  },
+  {
+    "pkg": "expect-type@1.4.0",
+    "license": "Apache-2.0"
+  },
+  {
+    "pkg": "fdir@6.5.0",
+    "license": "MIT"
+  },
+  {
+    "pkg": "fflate@0.6.11",
+    "license": "MIT"
+  },
+  {
+    "pkg": "fflate@0.8.4",
+    "license": "MIT"
+  },
+  {
+    "pkg": "glsl-noise@0.0.0",
+    "license": "MIT"
+  },
+  {
+    "pkg": "graceful-fs@4.2.12",
+    "license": "BlueOak-1.0.0"
+  },
+  {
+    "pkg": "hls.js@1.7.5",
+    "license": "Apache-2.0"
+  },
+  {
+    "pkg": "ieee754@1.2.1",
+    "license": "BSD-3-Clause"
+  },
+  {
+    "pkg": "immediate@3.0.6",
+    "license": "MIT"
+  },
+  {
+    "pkg": "is-promise@2.2.2",
+    "license": "MIT"
+  },
+  {
+    "pkg": "isexe@2.0.0",
+    "license": "ISC"
+  },
+  {
+    "pkg": "its-fine@2.1.1",
+    "license": "MIT"
+  },
+  {
+    "pkg": "jiti@2.7.0",
+    "license": "MIT"
+  },
+  {
+    "pkg": "lie@3.3.0",
+    "license": "MIT"
+  },
+  {
+    "pkg": "lightningcss-win32-x64-msvc@1.33.0",
+    "license": "MPL-2.0"
+  },
+  {
+    "pkg": "lightningcss@1.33.0",
+    "license": "MPL-2.0"
+  },
+  {
+    "pkg": "lucide-react@1.89.0",
+    "license": "ISC"
+  },
+  {
+    "pkg": "maath@0.10.8",
+    "license": "MIT"
+  },
+  {
+    "pkg": "magic-string@1.4.5",
+    "license": "MIT"
+  },
+  {
+    "pkg": "meshline@3.3.1",
+    "license": "MIT"
+  },
+  {
+    "pkg": "meshoptimizer@1.1.1",
+    "license": "MIT"
+  },
+  {
+    "pkg": "nanoid@3.3.20",
+    "license": "MIT"
+  },
+  {
+    "pkg": "napi-windows-process-start-time@0.1.0",
+    "license": "MIT"
+  },
+  {
+    "pkg": "obug@3.0.0",
+    "license": "MIT"
+  },
+  {
+    "pkg": "path-key@3.1.1",
+    "license": "MIT"
+  },
+  {
+    "pkg": "picocolors@1.1.1",
+    "license": "ISC"
+  },
+  {
+    "pkg": "picomatch@4.0.7",
+    "license": "MIT"
+  },
+  {
+    "pkg": "playwright-core@1.65.2",
+    "license": "Apache-2.0"
+  },
+  {
+    "pkg": "postcss@8.5.34",
+    "license": "MIT"
+  },
+  {
+    "pkg": "potpack@1.0.2",
+    "license": "ISC"
+  },
+  {
+    "pkg": "promise-worker-transferable@1.0.4",
+    "license": "Apache-2.0"
+  },
+  {
+    "pkg": "react-dom@19.3.1",
+    "license": "MIT"
+  },
+  {
+    "pkg": "react-use-measure@2.1.7",
+    "license": "MIT"
+  },
+  {
+    "pkg": "react@19.3.1",
+    "license": "MIT"
+  },
+  {
+    "pkg": "require-from-string@2.0.2",
+    "license": "MIT"
+  },
+  {
+    "pkg": "rolldown@1.4.0",
+    "license": "MIT"
+  },
+  {
+    "pkg": "scheduler@0.28.0",
+    "license": "MIT"
+  },
+  {
+    "pkg": "shebang-command@2.0.0",
+    "license": "MIT"
+  },
+  {
+    "pkg": "shebang-regex@3.0.0",
+    "license": "MIT"
+  },
+  {
+    "pkg": "source-map-js@1.3.0",
+    "license": "BSD-3-Clause"
+  },
+  {
+    "pkg": "stats-gl@2.4.2",
+    "license": "MIT"
+  },
+  {
+    "pkg": "stats.js@0.17.0",
+    "license": "MIT"
+  },
+  {
+    "pkg": "std-env@4.3.0",
+    "license": "MIT"
+  },
+  {
+    "pkg": "suspend-react@0.1.3",
+    "license": "MIT"
+  },
+  {
+    "pkg": "tailwindcss@4.3.5",
+    "license": "MIT"
+  },
+  {
+    "pkg": "tapable@2.3.6",
+    "license": "MIT"
+  },
+  {
+    "pkg": "three-mesh-bvh@0.8.3",
+    "license": "MIT"
+  },
+  {
+    "pkg": "three-stdlib@2.36.1",
+    "license": "MIT"
+  },
+  {
+    "pkg": "three@0.170.0",
+    "license": "MIT"
+  },
+  {
+    "pkg": "three@0.187.0",
+    "license": "MIT"
+  },
+  {
+    "pkg": "tinybench@6.2.5",
+    "license": "MIT"
+  },
+  {
+    "pkg": "tinyexec@1.5.1",
+    "license": "MIT"
+  },
+  {
+    "pkg": "tinyglobby@0.2.17",
+    "license": "MIT"
+  },
+  {
+    "pkg": "troika-three-text@0.52.5",
+    "license": "MIT"
+  },
+  {
+    "pkg": "troika-three-utils@0.52.5",
+    "license": "MIT"
+  },
+  {
+    "pkg": "troika-worker-utils@0.52.0",
+    "license": "MIT"
+  },
+  {
+    "pkg": "tslib@2.3.0",
+    "license": "0BSD"
+  },
+  {
+    "pkg": "tslib@2.8.1",
+    "license": "0BSD"
+  },
+  {
+    "pkg": "tunnel-rat@0.1.2",
+    "license": "MIT"
+  },
+  {
+    "pkg": "typescript@7.0.2",
+    "license": "Apache-2.0"
+  },
+  {
+    "pkg": "undici-types@8.9.0",
+    "license": "MIT"
+  },
+  {
+    "pkg": "use-sync-external-store@1.7.0",
+    "license": "MIT"
+  },
+  {
+    "pkg": "utility-types@3.11.0",
+    "license": "MIT"
+  },
+  {
+    "pkg": "vite@8.4.2",
+    "license": "MIT"
+  },
+  {
+    "pkg": "vitest@5.1.2",
+    "license": "MIT"
+  },
+  {
+    "pkg": "webgl-constants@1.1.1",
+    "license": "MIT (LICENSE file; no SPDX field)"
+  },
+  {
+    "pkg": "webgl-sdf-generator@1.1.1",
+    "license": "MIT"
+  },
+  {
+    "pkg": "which@2.0.2",
+    "license": "ISC"
+  },
+  {
+    "pkg": "why-is-node-running@3.2.1",
+    "license": "MIT"
+  },
+  {
+    "pkg": "zrender@6.1.0",
+    "license": "BSD-3-Clause"
+  },
+  {
+    "pkg": "zustand@4.5.7",
+    "license": "MIT"
+  },
+  {
+    "pkg": "zustand@5.1.0",
+    "license": "MIT"
+  }
+]

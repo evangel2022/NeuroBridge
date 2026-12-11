@@ -1,0 +1,56 @@
+{
+  "generatedAt": "2026-12-11T13:21:28.4707599+08:00",
+  "binary": "src-tauri\\target\\release\\neurobridge-studio.exe",
+  "binaryBytes": 9417728,
+  "rlibArtifacts": 0,
+  "crates": [
+    {
+      "crate": "cssparser",
+      "marker": "cssparser",
+      "presentInBinary": false,
+      "compiledForRelease": false
+    },
+    {
+      "crate": "selectors",
+      "marker": "selectors",
+      "presentInBinary": false,
+      "compiledForRelease": false
+    },
+    {
+      "crate": "dtoa-short",
+      "marker": "dtoa",
+      "presentInBinary": false,
+      "compiledForRelease": false
+    },
+    {
+      "crate": "option-ext",
+      "marker": "option-ext",
+      "presentInBinary": false,
+      "compiledForRelease": false
+    },
+    {
+      "crate": "dom_query",
+      "marker": "dom_query",
+      "presentInBinary": false,
+      "compiledForRelease": false
+    },
+    {
+      "crate": "tauri-utils",
+      "marker": "tauri-utils",
+      "presentInBinary": true,
+      "compiledForRelease": false
+    },
+    {
+      "crate": "tauri",
+      "marker": "tauri",
+      "presentInBinary": true,
+      "compiledForRelease": false
+    },
+    {
+      "crate": "serde",
+      "marker": "serde",
+      "presentInBinary": true,
+      "compiledForRelease": false
+    }
+  ]
+}
