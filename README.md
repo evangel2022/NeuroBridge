@@ -1,14 +1,24 @@
 # NeuroBridge Studio
 
+**English** · [简体中文](README.zh-CN.md)
+
 **A desktop workstation for exploring real EEG alongside an interactive anatomical
 brain — with a per-subject motor-imagery classifier you can inspect, probe, and
 reproduce.**
 
+| | |
+| --- | --- |
+| **Developer** | **Lei Meng** |
+| **Email** | **evangel2022@163.com** |
+| License | [Apache-2.0](LICENSE) |
+| Version | 0.1.0 · Developer Preview |
+| Platform | Windows 11 x64 |
+
+[![BrainTwin Studio — recorded EEG driving the 3D brain](docs/demo/02-braintwin-real-eeg.png)](docs/demo/02-braintwin-real-eeg.png)
+
 NeuroBridge Studio replays recorded EEG files, extracts frequency-band features,
 classifies motor imagery, and drives a realistic 3D brain model from the measured
 scalp data. Everything runs locally. Nothing is sent anywhere.
-
-[![BrainTwin Studio — recorded EEG driving the 3D brain](docs/screenshots/20-braintwin-real-eeg.png)](docs/screenshots/20-braintwin-real-eeg.png)
 
 > **This is a research and demonstration tool, not a medical device.**
 > It cannot read thoughts and provides no clinical guidance.
@@ -18,9 +28,23 @@ scalp data. Everything runs locally. Nothing is sent anywhere.
 
 ---
 
+## Contents
+
+- [What it does](#what-it-does)
+- [Data flow](#data-flow)
+- [Getting started](#getting-started)
+- [The numbers, stated plainly](#the-numbers-stated-plainly)
+- [What this is not](#what-this-is-not)
+- [Development](#development)
+- [Third-party assets and licences](#third-party-assets-and-licences)
+- [Documentation](#documentation)
+- [Status](#status)
+
+---
+
 ## What it does
 
-### Interactive BrainTwin
+### Interactive 3D BrainTwin
 
 A 19-structure anatomical brain (BodyParts3D, CC BY 4.0) rendered with real
 shading, orbit/zoom/pan, structure picking, an anatomy tree, hide/isolate, and six
@@ -42,7 +66,7 @@ panel reports **Uncertain — rejected** instead of guessing.
 
 | Accepted prediction | Rejection |
 | --- | --- |
-| ![](docs/screenshots/24-panel-classification.png) | ![](docs/screenshots/26-panel-rejection.png) |
+| ![](docs/demo/04-panel-classification.png) | ![](docs/demo/08-rejection-state.png) |
 
 ### Frequency analysis
 
@@ -103,7 +127,8 @@ python scripts/fetch_eegmmidb.py --subjects 4,7 --runs R03,R07
 
 Then: **BrainTwin Studio → EEG data source → S004 / R03 → Load recording → Play**.
 
-Full instructions: [INSTALL.md](INSTALL.md) · five-minute tour: [QUICKSTART.md](QUICKSTART.md)
+Full instructions: [INSTALL.md](INSTALL.md) · five-minute tour: [QUICKSTART.md](QUICKSTART.md) ·
+building from source: [BUILD.md](BUILD.md)
 
 ---
 
@@ -144,9 +169,9 @@ Reproduce it yourself: [EXPERIMENT-REPRODUCIBILITY.md](EXPERIMENT-REPRODUCIBILIT
 ## Development
 
 ```bash
-npm test                    # 33 TypeScript tests
-cd py && python -m pytest tests -q   # 48 Python tests
-cargo test --manifest-path src-tauri/Cargo.toml   # 9 Rust tests
+npm test                                         # 38 TypeScript tests
+cd py && python -m pytest tests -q               # 48 Python tests
+cargo test --manifest-path src-tauri/Cargo.toml  # 10 Rust tests
 ```
 
 **Stack:** Tauri 2 · React 19 · TypeScript · three.js / React Three Fiber ·
@@ -157,7 +182,7 @@ src/          React UI, 3D scene, EDF parser, replay controller
 py/nb_eeg/    DSP, epoching, CSP+LDA, calibration, experiment runner
 src-tauri/    Rust shell + Python sidecar bridge
 scripts/      doctor, dataset fetch, audits, verification
-docs/         reports, provenance, screenshots
+docs/         model provenance, licence audit, screenshots
 ```
 
 ---
@@ -172,12 +197,21 @@ docs/         reports, provenance, screenshots
 | Python deps (numpy, scipy, scikit-learn, pyedflib) | BSD-3-Clause | — |
 | Rust / npm deps | MIT / Apache-2.0 / ISC | — |
 
-> BodyParts3D, © The Database Center for Life Science licensed under CC
-> Attribution 4.0 International. Modifications: 45 source meshes grouped into 19
-> structures, recentred and scaled, axes converted to Y-up, smooth normals
-> recomputed, illustrative colours assigned, materials overridden at render time.
+> **The anatomy model is NOT covered by the Apache-2.0 licence.**
+> BodyParts3D, © The Database Center for Life Science licensed under
+> [CC Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/).
+> Modifications: 45 source meshes grouped into 19 structures, recentred and scaled,
+> axes converted to Y-up, smooth normals recomputed, illustrative colours assigned,
+> materials overridden at render time.
 
-Full notices: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) ·
+Every EEG recording shown comes from the PhysioNet EEG Motor Movement/Imagery
+Dataset, distributed under **ODC-By 1.0**. The dataset is **not** redistributed
+with this project; if you download it, you carry the attribution obligation:
+
+> Schalk, G. (2009). EEG Motor Movement/Imagery Dataset (version 1.0.0).
+> PhysioNet. https://doi.org/10.13026/C28G6P
+
+Full notices: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) · [NOTICE](NOTICE) ·
 Licence audit: [docs/R4-LICENCE-REVIEW.md](docs/R4-LICENCE-REVIEW.md) ·
 Model provenance: [docs/reuse/](docs/reuse/)
 
@@ -206,22 +240,33 @@ Lei Meng. See [NOTICE](NOTICE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.
 
 | | |
 | --- | --- |
-| [中文说明](README.zh-CN.md) | Chinese README |
+| [简体中文](README.zh-CN.md) | Chinese README |
 | [INSTALL](INSTALL.md) | Setup and troubleshooting |
 | [QUICKSTART](QUICKSTART.md) | Five-minute tour |
+| [BUILD](BUILD.md) | Building from source, running tests |
 | [DATASET](DATASET.md) | Data, licence, channel requirements |
 | [SCIENTIFIC-LIMITATIONS](SCIENTIFIC-LIMITATIONS.md) | What the numbers mean |
 | [EXPERIMENT-REPRODUCIBILITY](EXPERIMENT-REPRODUCIBILITY.md) | Retrain and verify |
 | [KNOWN-LIMITATIONS](KNOWN-LIMITATIONS.md) | Current gaps |
+| [SECURITY](SECURITY.md) | Data handling, network, reporting |
+| [CHANGELOG](CHANGELOG.md) | What changed |
 | [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES.md) | Attribution |
 
 ---
 
 ## Status
 
-**0.1.0 Developer Preview** — release candidate verified on Windows 11:
-30-minute wall-clock stability (0 stalls, 0 errors), 90 automated tests passing,
-scientific audit 11/11. See [docs/NB-002-E-FINAL-ACCEPTANCE.md](docs/NB-002-E-FINAL-ACCEPTANCE.md).
+**0.1.0 Developer Preview** — verified on Windows 11: 30-minute wall-clock
+stability (0 stalls, 0 errors), 96 automated tests passing, scientific audit
+11/11.
 
 Known limitation: a recording is ~123 s, so continuous playback loops by
 restarting. See [KNOWN-LIMITATIONS.md](KNOWN-LIMITATIONS.md).
+
+---
+
+## Contact
+
+**Developer:** Lei Meng
+**Email:** [evangel2022@163.com](mailto:evangel2022@163.com)
+**Repository:** <https://github.com/evangel2022/NeuroBridge>

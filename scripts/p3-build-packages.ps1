@@ -147,11 +147,32 @@ if (Test-Path $freshDist) {
 }
 
 # The RC layout already excludes data, models, source maps and caches.
-# Add the release-level legal files and docs if missing.
-foreach ($f in @('LICENSE', 'NOTICE', 'THIRD_PARTY_NOTICES.md', 'BUILD.md', 'SECURITY.md', 'CHANGELOG.md')) {
+# Refresh every documentation file in the binary package from the repository
+# root, so the package cannot ship a stale copy.
+#
+# The package is assembled from the NB-RELEASE-001 snapshot, whose README predates
+# the bilingual rewrite and the developer-info header. Copying only LICENSE/NOTICE
+# left the bundled README out of date -- a package that documents an older project
+# than the one it contains.
+$binDocs = @(
+    'LICENSE', 'NOTICE', 'THIRD_PARTY_NOTICES.md',
+    'README.md', 'README.zh-CN.md',
+    'INSTALL.md', 'QUICKSTART.md', 'BUILD.md', 'SECURITY.md', 'CHANGELOG.md',
+    'DATASET.md', 'SCIENTIFIC-LIMITATIONS.md', 'EXPERIMENT-REPRODUCIBILITY.md',
+    'KNOWN-LIMITATIONS.md', 'requirements.txt'
+)
+foreach ($f in $binDocs) {
     $p = Join-Path $repo $f
-    if (Test-Path $p) { Copy-Item $p (Join-Path $binDir $f) -Force }
+    if (Test-Path $p) {
+        Copy-Item $p (Join-Path $binDir $f) -Force
+    } else {
+        Write-Output "  WARNING: binary package is missing required doc: $f"
+    }
 }
+# The KNOWN-LIMITATIONS.md in docs/ was a divergent duplicate and has been removed;
+# ensure no stale copy lingers inside the package.
+$staleKnown = Join-Path $binDir 'docs\KNOWN-LIMITATIONS.md'
+if (Test-Path $staleKnown) { Remove-Item $staleKnown -Force }
 
 # Remove anything that must never be in a binary package.
 # Only genuinely disposable directories -- NOT dist/ (compiled UI + brain model).

@@ -4,7 +4,7 @@ An honest inventory of what is missing, imperfect, or deliberately out of scope 
 this release. Nothing here is a hidden defect; if it mattered to a developer, it is
 on this list.
 
-For scientific caveats see [SCIENTIFIC-LIMITATIONS.md](../SCIENTIFIC-LIMITATIONS.md).
+For scientific caveats see [SCIENTIFIC-LIMITATIONS.md](SCIENTIFIC-LIMITATIONS.md).
 
 ---
 
@@ -20,7 +20,7 @@ variability in motor-imagery decodability, not a pipeline defect — the same
 pipeline scores 0.897 on S004 and 0.500 on S003.
 
 No subject selection, threshold tuning, or re-splitting was applied to reach the
-target. See [SCIENTIFIC-LIMITATIONS.md](../SCIENTIFIC-LIMITATIONS.md) §1.
+target. See [SCIENTIFIC-LIMITATIONS.md](SCIENTIFIC-LIMITATIONS.md) §1.
 
 ### 1.2 Rejection does not reliably improve accuracy
 The classifier can abstain when the decision margin is low. Measured effect:
@@ -148,12 +148,12 @@ choice belongs to the project owner.
 Without a licence file, a public source release defaults to "all rights reserved",
 which contradicts the purpose of a Developer Preview. This is the primary
 reservation on the release verdict. See
-[docs/R4-LICENCE-REVIEW.md](R4-LICENCE-REVIEW.md) §7.
+[docs/R4-LICENCE-REVIEW.md](docs/R4-LICENCE-REVIEW.md) §7.
 
 ### 5.2 No EEG data or trained models are shipped
 Both are produced by the developer following
-[DATASET.md](../DATASET.md) and
-[EXPERIMENT-REPRODUCIBILITY.md](../EXPERIMENT-REPRODUCIBILITY.md). This keeps the
+[DATASET.md](DATASET.md) and
+[EXPERIMENT-REPRODUCIBILITY.md](EXPERIMENT-REPRODUCIBILITY.md). This keeps the
 package small and the dataset attribution with the developer, but means a fresh
 clone shows only the synthetic generator until those steps are run.
 
